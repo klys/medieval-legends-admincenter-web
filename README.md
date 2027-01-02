@@ -10,5 +10,5 @@ repository:
 npm ci && npm test && VITE_API_URL=https://admin-ml-api.klys.tech npm run build
 ```
 
-Then replace `index.html`, `emblem.svg`, `assets/` and `fonts/` here with those in `dist/`, keep `CNAME` and `.nojekyll`,
+Then replace `index.html`, `emblem.svg`, `assets/`, `fonts/` and `items/` here with those in `dist/`, keep `CNAME` and `.nojekyll`,
 commit and push. The API's address is fixed in the build, also in the page's content security policy.
